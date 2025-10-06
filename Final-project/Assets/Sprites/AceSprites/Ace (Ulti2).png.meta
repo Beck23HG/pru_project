@@ -1,0 +1,1329 @@
+fileFormatVersion: 2
+guid: 521c3bd716a95c54c94b19f3ba9bae1c
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ace (Ulti2)_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 795
+        width: 208
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c74443685c633e3439c50ec41d9ac614
+      internalID: -755120257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_1
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 683
+        width: 256
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3077f9ce5316a4e449328ec695f5b54b
+      internalID: 438859711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 723
+        width: 208
+        height: 153
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50e39c2dd033a5b40a1220a983a01091
+      internalID: -1169127436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_3
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 797
+        width: 40
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcbb09ac059daee4391e032f9b54086f
+      internalID: 1870171833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_4
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 804
+        width: 36
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6f5a2f4e2b7144180205ce894761a2
+      internalID: -115001637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_5
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 683
+        width: 256
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9603487341559c458ace77315f21a59
+      internalID: 793538789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_6
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 577
+        width: 36
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 610230ea1902f504383e3fb238e3a2d8
+      internalID: -1201227325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_7
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 577
+        width: 47
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c79e120661832e42a1abebc610c7185
+      internalID: 452175680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 577
+        width: 49
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe1e1aaa933ce1d4c93abae33a9c62c3
+      internalID: 1038275669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_9
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 577
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43b966462dd290a4cb9c2cbbd08acfc1
+      internalID: 2051277655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_10
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 577
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e682709ef6817741987ff6a42a9ad74
+      internalID: 663759047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_11
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 577
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c168a7b89219074d879e713d91e4b7f
+      internalID: -1011922068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_12
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 577
+        width: 41
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77f1b7ba74a4e74dadeebc35983eea0
+      internalID: -104424339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 577
+        width: 42
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea712cddd6f037f4f8a0a128b0577d56
+      internalID: -1410388293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_14
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 577
+        width: 31
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b3826cdb6c198b45a32f18bc417bcf0
+      internalID: 822816947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_15
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 577
+        width: 31
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88b451fb4af28f144997331b4d317d63
+      internalID: 1180011132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_16
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 577
+        width: 30
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcab89b0814949f469898a6fd9a5ad1f
+      internalID: 1562508228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_17
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 577
+        width: 33
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2abf917701cc024fb5f755c62720a15
+      internalID: 2144137837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_18
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 577
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 329c2a77b35774f4691605c91802571b
+      internalID: 1887333779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_19
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 577
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67364e2dfe2ac0e4d950ec3531d036ee
+      internalID: 503889107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_20
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 577
+        width: 30
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e8a698b715427d4b9b800b192f2c543
+      internalID: -634145326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_21
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 577
+        width: 35
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0730216a9c98f7f47b62d5657b60aad1
+      internalID: -1046789283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_22
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 577
+        width: 42
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a4602886c37408b488ffa9e7eb91e13d
+      internalID: 1162842152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_23
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 577
+        width: 49
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34233014d42da9e49a2d04d117f2ce82
+      internalID: 1400296062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_24
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 577
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82cf11b68fecf4943a2abebb0ead065c
+      internalID: 1604976407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_25
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 504
+        width: 74
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ed8bd7bd8f8581408b40a423cf23698
+      internalID: 728299995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 504
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59d5cddeba29e2d4987d000039f67b44
+      internalID: 76722604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_27
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 504
+        width: 58
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 808a9a86dffada149b6eeb66b914a8bc
+      internalID: 1147651347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_28
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 504
+        width: 48
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045acb531abf88f40ba0af202c4e4b58
+      internalID: -1484966405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_29
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 504
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 35c1d0ff6d9a74e45b7c3ef8792b45ab
+      internalID: -2124485521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_30
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 504
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a425c7e716d4d4aa1db877383abb09
+      internalID: -1526207660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_66
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 368
+        width: 123
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3c907a63ffdd140822a52f6df1d9e7
+      internalID: -716551379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_67
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 368
+        width: 120
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24eeddd199ce5dd47836c311aa640f8c
+      internalID: -912190774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_65
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 386
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6b5336226eff1141beab362250fca35
+      internalID: 521326366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_68
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 357
+        width: 124
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0fdb6fcc8f98d4c9698b67f9fe9c30
+      internalID: 1545254016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_90
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 362
+        width: 121
+        height: 127
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 466373d8c808c664480f640363e4005c
+      internalID: -530803910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_62
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 424
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 991d2ea6424b52640ab8e0279b83cd64
+      internalID: 519319632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_63
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 417
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0dfb79cbb8f05d4186f6e484bf97ee0
+      internalID: -1259989675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_64
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 403
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 147b57142207e7c46993a2fae46c0a90
+      internalID: -1795893121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_91
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 205
+        width: 126
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9706487bd122fb74c97c310ac0ee74b3
+      internalID: -1550033160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_92
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 192
+        width: 152
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2157590b2a4fca4c8e11b943073c7f9
+      internalID: -116962906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_93
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 194
+        width: 147
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97ec77e6e156c124c8b55b8641b763a0
+      internalID: 424256323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_94
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 192
+        width: 155
+        height: 151
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33ee56ef0618a8b4cb7b5413dc26228c
+      internalID: 704312966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_96
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 187
+        width: 165
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26b5241589113a646aaa873d377d87e6
+      internalID: 31633887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_95
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 187
+        width: 165
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479b6726da4dd9e4a9a4f8c5b439e76f
+      internalID: -942769880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_97
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 10
+        width: 165
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97bd2fb560c79164b83515f60a47e11f
+      internalID: -1281085828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_98
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 10
+        width: 171
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af0c3493a1ecf3b408d518626bcc2d3c
+      internalID: 604500190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ace (Ulti2)_99
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 10
+        width: 172
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e1865a117a8d14f93a67ea1d483ebe
+      internalID: 1917691689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Ace (Ulti2)_0: -755120257
+      Ace (Ulti2)_1: 438859711
+      Ace (Ulti2)_10: 663759047
+      Ace (Ulti2)_100: -1446596977
+      Ace (Ulti2)_101: -777889282
+      Ace (Ulti2)_102: -1801129241
+      Ace (Ulti2)_103: -615224494
+      Ace (Ulti2)_104: 241626087
+      Ace (Ulti2)_105: -338162202
+      Ace (Ulti2)_106: 991366541
+      Ace (Ulti2)_107: 904177301
+      Ace (Ulti2)_108: -684459368
+      Ace (Ulti2)_109: 242525781
+      Ace (Ulti2)_11: -1011922068
+      Ace (Ulti2)_110: 1299972949
+      Ace (Ulti2)_111: 31958003
+      Ace (Ulti2)_112: 239477917
+      Ace (Ulti2)_113: -572476658
+      Ace (Ulti2)_114: 1857281071
+      Ace (Ulti2)_115: 1476659485
+      Ace (Ulti2)_116: 1605824451
+      Ace (Ulti2)_117: 1394134545
+      Ace (Ulti2)_118: -933662950
+      Ace (Ulti2)_119: 346237703
+      Ace (Ulti2)_12: -104424339
+      Ace (Ulti2)_120: 1363449366
+      Ace (Ulti2)_121: -1046995062
+      Ace (Ulti2)_122: -534482461
+      Ace (Ulti2)_123: -568303439
+      Ace (Ulti2)_124: -1552685243
+      Ace (Ulti2)_125: -193567960
+      Ace (Ulti2)_126: 32991662
+      Ace (Ulti2)_127: -2047308452
+      Ace (Ulti2)_128: 1655124995
+      Ace (Ulti2)_129: -538838868
+      Ace (Ulti2)_13: -1410388293
+      Ace (Ulti2)_130: 709499153
+      Ace (Ulti2)_131: -2130143743
+      Ace (Ulti2)_132: -781847363
+      Ace (Ulti2)_133: -2089669376
+      Ace (Ulti2)_134: 2041139493
+      Ace (Ulti2)_135: -827578635
+      Ace (Ulti2)_136: 2013338851
+      Ace (Ulti2)_137: 585940331
+      Ace (Ulti2)_138: 662336424
+      Ace (Ulti2)_139: -1959695503
+      Ace (Ulti2)_14: 822816947
+      Ace (Ulti2)_140: 1741974832
+      Ace (Ulti2)_141: -685302406
+      Ace (Ulti2)_142: 1912544669
+      Ace (Ulti2)_143: 225472354
+      Ace (Ulti2)_144: -1088792902
+      Ace (Ulti2)_145: -837648761
+      Ace (Ulti2)_146: -492962641
+      Ace (Ulti2)_147: -1225046261
+      Ace (Ulti2)_148: 1815138058
+      Ace (Ulti2)_149: 3427617
+      Ace (Ulti2)_15: 1180011132
+      Ace (Ulti2)_150: 160914138
+      Ace (Ulti2)_151: -1776978315
+      Ace (Ulti2)_152: 182342522
+      Ace (Ulti2)_153: -752280718
+      Ace (Ulti2)_154: 504260883
+      Ace (Ulti2)_155: -373951728
+      Ace (Ulti2)_156: -1201150243
+      Ace (Ulti2)_157: 1712717942
+      Ace (Ulti2)_158: -1580760917
+      Ace (Ulti2)_159: -282488849
+      Ace (Ulti2)_16: 1562508228
+      Ace (Ulti2)_160: 2000570498
+      Ace (Ulti2)_161: -831428595
+      Ace (Ulti2)_162: 737560310
+      Ace (Ulti2)_163: 65640496
+      Ace (Ulti2)_164: 389405081
+      Ace (Ulti2)_165: 431310349
+      Ace (Ulti2)_166: -117217644
+      Ace (Ulti2)_167: 1557129484
+      Ace (Ulti2)_168: 988560284
+      Ace (Ulti2)_169: -203452800
+      Ace (Ulti2)_17: 2144137837
+      Ace (Ulti2)_170: 1017240113
+      Ace (Ulti2)_171: 897770456
+      Ace (Ulti2)_172: -873778904
+      Ace (Ulti2)_173: -621705367
+      Ace (Ulti2)_174: -956362582
+      Ace (Ulti2)_175: -15993817
+      Ace (Ulti2)_176: -1177114477
+      Ace (Ulti2)_177: -2086157467
+      Ace (Ulti2)_178: -1279251850
+      Ace (Ulti2)_179: 549098452
+      Ace (Ulti2)_18: 1887333779
+      Ace (Ulti2)_180: -1231608102
+      Ace (Ulti2)_181: -311612782
+      Ace (Ulti2)_182: 1361345070
+      Ace (Ulti2)_183: 1004455921
+      Ace (Ulti2)_184: 431281866
+      Ace (Ulti2)_185: 1869747376
+      Ace (Ulti2)_186: 2076998930
+      Ace (Ulti2)_187: -19736314
+      Ace (Ulti2)_188: 331531009
+      Ace (Ulti2)_189: 1911082215
+      Ace (Ulti2)_19: 503889107
+      Ace (Ulti2)_190: 1882975346
+      Ace (Ulti2)_191: 164760552
+      Ace (Ulti2)_192: -754571471
+      Ace (Ulti2)_193: -147884237
+      Ace (Ulti2)_194: -605172386
+      Ace (Ulti2)_195: 544360693
+      Ace (Ulti2)_196: -804471786
+      Ace (Ulti2)_197: -757674023
+      Ace (Ulti2)_198: 1225352266
+      Ace (Ulti2)_199: -2036422104
+      Ace (Ulti2)_2: -1169127436
+      Ace (Ulti2)_20: -634145326
+      Ace (Ulti2)_200: -1457609189
+      Ace (Ulti2)_201: -1626714731
+      Ace (Ulti2)_202: 1504795856
+      Ace (Ulti2)_203: 931258596
+      Ace (Ulti2)_204: -1963417624
+      Ace (Ulti2)_205: -1433080028
+      Ace (Ulti2)_206: -560976673
+      Ace (Ulti2)_207: 1760874443
+      Ace (Ulti2)_208: 793916619
+      Ace (Ulti2)_209: 1048077785
+      Ace (Ulti2)_21: -1046789283
+      Ace (Ulti2)_22: 1162842152
+      Ace (Ulti2)_23: 1400296062
+      Ace (Ulti2)_24: 1604976407
+      Ace (Ulti2)_25: 728299995
+      Ace (Ulti2)_26: 76722604
+      Ace (Ulti2)_27: 1147651347
+      Ace (Ulti2)_28: -1484966405
+      Ace (Ulti2)_29: -2124485521
+      Ace (Ulti2)_3: 1870171833
+      Ace (Ulti2)_30: -1526207660
+      Ace (Ulti2)_34: -996659224
+      Ace (Ulti2)_35: -1405566362
+      Ace (Ulti2)_36: 165844798
+      Ace (Ulti2)_37: 723022320
+      Ace (Ulti2)_38: 518474221
+      Ace (Ulti2)_39: -45895675
+      Ace (Ulti2)_4: -115001637
+      Ace (Ulti2)_40: -921037571
+      Ace (Ulti2)_41: -639716342
+      Ace (Ulti2)_42: 404553599
+      Ace (Ulti2)_43: 1377725385
+      Ace (Ulti2)_44: -1916053607
+      Ace (Ulti2)_45: -1973107140
+      Ace (Ulti2)_46: -3589460
+      Ace (Ulti2)_47: -157743122
+      Ace (Ulti2)_48: -652746315
+      Ace (Ulti2)_49: -812894384
+      Ace (Ulti2)_5: 793538789
+      Ace (Ulti2)_50: -176575155
+      Ace (Ulti2)_51: 154080079
+      Ace (Ulti2)_52: 1715257217
+      Ace (Ulti2)_53: 2022553690
+      Ace (Ulti2)_54: -736866448
+      Ace (Ulti2)_57: -498511774
+      Ace (Ulti2)_6: -1201227325
+      Ace (Ulti2)_61: -96771295
+      Ace (Ulti2)_62: 519319632
+      Ace (Ulti2)_63: -1259989675
+      Ace (Ulti2)_64: -1795893121
+      Ace (Ulti2)_65: 521326366
+      Ace (Ulti2)_66: -716551379
+      Ace (Ulti2)_67: -912190774
+      Ace (Ulti2)_68: 1545254016
+      Ace (Ulti2)_7: 452175680
+      Ace (Ulti2)_70: -803098185
+      Ace (Ulti2)_78: 279415830
+      Ace (Ulti2)_79: 1230650354
+      Ace (Ulti2)_8: 1038275669
+      Ace (Ulti2)_80: 1802186321
+      Ace (Ulti2)_81: 1072225365
+      Ace (Ulti2)_82: -857757990
+      Ace (Ulti2)_83: -78831765
+      Ace (Ulti2)_84: -745291377
+      Ace (Ulti2)_85: 76956588
+      Ace (Ulti2)_86: -1063359973
+      Ace (Ulti2)_87: -1262617809
+      Ace (Ulti2)_88: 364073503
+      Ace (Ulti2)_89: 375278320
+      Ace (Ulti2)_9: 2051277655
+      Ace (Ulti2)_90: -530803910
+      Ace (Ulti2)_91: -1550033160
+      Ace (Ulti2)_92: -116962906
+      Ace (Ulti2)_93: 424256323
+      Ace (Ulti2)_94: 704312966
+      Ace (Ulti2)_95: -942769880
+      Ace (Ulti2)_96: 31633887
+      Ace (Ulti2)_97: -1281085828
+      Ace (Ulti2)_98: 604500190
+      Ace (Ulti2)_99: 1917691689
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

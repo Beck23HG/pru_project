@@ -1,0 +1,2293 @@
+fileFormatVersion: 2
+guid: 248df425ca92d434ea7ad74b2312c039
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Smoker7_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 939
+        width: 41
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78c405d9644cd8d48a92636cb1c76726
+      internalID: 1300560262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_5
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 939
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa0ab34b637f45f40a438bffbb8d9e57
+      internalID: 1978260591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_6
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 939
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aca0268f17834ab47b8c97cf48ee056f
+      internalID: -1152421724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_7
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 938
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c14d96bd3168fc3438fec7f9329a93e0
+      internalID: -544406893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_8
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 938
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02342d13d49af8e499cc913f1ef011f0
+      internalID: -229394639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_9
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 939
+        width: 77
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 32d9673860f9f9f4f9538d13031e5b59
+      internalID: 58756378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_10
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 876
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5342d56e30bc5ee498d65ced9b13e7ed
+      internalID: 580792862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_11
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 869
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d63ee23b34185c4da6599e4419983e6
+      internalID: 651700713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_12
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 863
+        width: 54
+        height: 43
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 907a0d6a77d644342aefa40262800ac1
+      internalID: -1549806850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_13
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 855
+        width: 72
+        height: 53
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f551dfdc8106aef4088c57f3c20d7bdd
+      internalID: -214355665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_14
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 852
+        width: 84
+        height: 57
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25998223ac6ede04b9be1baff888aeab
+      internalID: -592125008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_15
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 851
+        width: 97
+        height: 58
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c553d75e749a0b468ab308197192f49
+      internalID: -762393524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_16
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 848
+        width: 110
+        height: 64
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec054e8ff13e3ea4eaafea8021966a34
+      internalID: 630750125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_17
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 853
+        width: 116
+        height: 57
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5345616923a7ca4d82ffb010510bb9c
+      internalID: -855683322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_18
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 854
+        width: 123
+        height: 56
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1519197e4af3a184381bbc2f581a37b9
+      internalID: -796676821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 764
+        width: 124
+        height: 55
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b786b7ec7200d414289680bd69f0dfac
+      internalID: -1701878172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_20
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 765
+        width: 125
+        height: 58
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 301e833efe304054e993aae007e2a9eb
+      internalID: -776602162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_21
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 765
+        width: 124
+        height: 57
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25dad1aa0de4e884ca128635cfd7fe8e
+      internalID: -1661295750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_22
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 760
+        width: 117
+        height: 60
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6250ff3e1b19734f8185391999d731d
+      internalID: -1979717241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_23
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 755
+        width: 110
+        height: 70
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c30b5ce14c48814ba0871c302ddbf09
+      internalID: -955372760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_24
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 753
+        width: 102
+        height: 72
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e7668d5cfc93e845914652c05b36f95
+      internalID: 2115131491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_25
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 657
+        width: 95
+        height: 71
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cabdb42887104344d8e8b55b5b725807
+      internalID: 432867088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_26
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 656
+        width: 89
+        height: 73
+      alignment: 9
+      pivot: {x: 0.2, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f695e5976c6f18d4a9bfbff49cdc18c8
+      internalID: -1831096522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_27
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 658
+        width: 82
+        height: 70
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e26d600a260ac141b19d294fb157d07
+      internalID: -1393056957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_28
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 660
+        width: 76
+        height: 67
+      alignment: 9
+      pivot: {x: 0.3, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 896e5de7376030347b4f2ebec6e94dee
+      internalID: -1244692108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_29
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 661
+        width: 73
+        height: 65
+      alignment: 9
+      pivot: {x: 0.4, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 663d6be783dbfa648bd70217a1cc9d9b
+      internalID: 284319860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_30
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 660
+        width: 71
+        height: 67
+      alignment: 9
+      pivot: {x: 0.4, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbb01fc7ebd4db746a29de26970469df
+      internalID: 1658290496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_85
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 476
+        width: 38
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40b132f6d1ee78b489e7a8adc6b21bad
+      internalID: -1520849083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_86
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 476
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6239e75b1a8b4ee4f9a6168032a7f0eb
+      internalID: -1030613425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_87
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 476
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a31f050aa9a2a84aafb75d82209549f
+      internalID: 1241068647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_88
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 476
+        width: 42
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 732ce66a456f9a64f98057a32fd26706
+      internalID: 1874255854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_89
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 476
+        width: 42
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4ebe534dc17c1734382525c6e7a30ff3
+      internalID: -961891695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_90
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 476
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b937a658ead74449a19522a28e1a3e9
+      internalID: -701307789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_91
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 476
+        width: 53
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8323ea0ef136e84499f7233380f524de
+      internalID: 1173391378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_92
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 476
+        width: 53
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efc512629fc3d9945bccbf9e743f22ac
+      internalID: 521774377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_93
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 476
+        width: 36
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb5b0db2c01e3aa4996df8991073ed5b
+      internalID: -653339869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_101
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 380
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 016d60130a835314485471b34ac80b47
+      internalID: -742526464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_102
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 380
+        width: 55
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 474185486bc5fc34a8d6412d37dd1d69
+      internalID: -600980909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_103
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 380
+        width: 46
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2980931c77716240939cdbc1a482844
+      internalID: 2006188634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_104
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 380
+        width: 39
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b1c86bd99a4d254abeefd7b2868915a
+      internalID: -132422007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_105
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 380
+        width: 47
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5c83f45b1cf7e42af434a4361f061e
+      internalID: 1656151693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_106
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 380
+        width: 49
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fdac742c8d06e6544b83e1b48ecce692
+      internalID: 463119639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_107
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 380
+        width: 41
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9307de66152bc6a46bfc12eb30037783
+      internalID: 317551849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_108
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 383
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d964aceade0f094dae671f2fd26f750
+      internalID: -365582535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_118
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 271
+        width: 41
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 414f04278fc122f458b08ca3e5d67d36
+      internalID: 585315947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_119
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 271
+        width: 41
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c09e99a7440eea49821e8107415cd77
+      internalID: -1616025481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_120
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 276
+        width: 48
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27ea1df7c51d4c14dbc2686f8407641a
+      internalID: -2097030897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_121
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 280
+        width: 55
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c49136ca3d407a4fbd3b0305543aa8d
+      internalID: 385525745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_122
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 280
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 483dfd1df0ce1cb49b906d3a9261d11b
+      internalID: -2014821465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_123
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 280
+        width: 52
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a6cd5d7b485a7449900367a6165d98a
+      internalID: -724307984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_124
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 276
+        width: 43
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fccd8f9f737426449b00bea1b4027f9
+      internalID: 1757716560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_125
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 280
+        width: 39
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 426cd49971a2eb34b89150a198f56ae0
+      internalID: 734874229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_126
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 280
+        width: 43
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911562ecebc1b9240a394e77929cf512
+      internalID: 147227450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_127
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 280
+        width: 43
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63683501238747047bab7df3880d448f
+      internalID: -1751200345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_128
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 280
+        width: 52
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e1cd15b6e2e9714c93491374c8f12ce
+      internalID: -356658637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_129
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 280
+        width: 52
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 68595219874c49d44a82de82855f5e5a
+      internalID: 2102200714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_130
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 280
+        width: 39
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46106ad663daca04895a6c56bc3edad2
+      internalID: 98772849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_140
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 179
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02e32759ca8a81545a3625dc9bf4a9d6
+      internalID: 1192905180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_141
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 179
+        width: 42
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec92338239964f0498d366c7dd4e5d7e
+      internalID: 2082551125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_142
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 179
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7992685537d05a94cb7675bad132bece
+      internalID: -1560984599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_143
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 179
+        width: 45
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9671760b479712c4784168eaa564ba74
+      internalID: 570093688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_144
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 179
+        width: 45
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c140d67c67760bc42bd849ce51d316f3
+      internalID: 1141062005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_145
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 179
+        width: 37
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e56e299d0c9d1e4a984d75582733073
+      internalID: -2024156656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_146
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 179
+        width: 47
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 397270c4dc1e9204eab3d430361e2164
+      internalID: -1216956209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_147
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 179
+        width: 48
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c454e73a77351c64dbe45c5762e2bcb7
+      internalID: 988846156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_148
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 179
+        width: 50
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff78f9c9e16dd24fbd719e0031498b0
+      internalID: -15165772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_149
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 179
+        width: 58
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a965f92750cf7048b1c41193e694159
+      internalID: 1042218142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_150
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 179
+        width: 75
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 214a09af0344a9b49a76778d190919d2
+      internalID: -838606994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_151
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 179
+        width: 75
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d0b975d259dcfe44a411234be05255a
+      internalID: 1343001510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_152
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 179
+        width: 52
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e51d07adca6e6a94dbbf3274cc0af37c
+      internalID: 1883079711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_153
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 179
+        width: 39
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.57}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cc2544ea416fb540a91d4e1e635c7e2
+      internalID: -1286154976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_154
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 179
+        width: 42
+        height: 74
+      alignment: 9
+      pivot: {x: 0.5, y: 0.55}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdcb5c8c0c2d1a445aee04415863bcc2
+      internalID: -400322053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_155
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 93
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e011a4ebfe56ff4b9bf0fb77bfd5563
+      internalID: -184344849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_156
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 93
+        width: 32
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 279001f14a4147b43ba1235670cacabd
+      internalID: -1592426906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_157
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 93
+        width: 34
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97671d41c371f24aa03a2dc790dddc9
+      internalID: -225883369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_158
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 97
+        width: 71
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 116e4eb848b62984b9524e289ce2d14c
+      internalID: -249784753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_159
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 93
+        width: 70
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb5e57f3ef351304d871bd48b6e4deeb
+      internalID: -586152848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_160
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 98
+        width: 71
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65bf7243026db6946b8b3206126cd463
+      internalID: -647752271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_161
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 93
+        width: 71
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 0.8}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de680a1d70bc456469d165cdd049b7cf
+      internalID: -568359123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_162
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 93
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d2ad14cc5c3e748b17e413f83f897f
+      internalID: 1358586848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_163
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 93
+        width: 46
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6335636fe93ab5642a865035473e482e
+      internalID: 1709095534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_164
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 93
+        width: 47
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d3c67ee4797880408e25c03cd174167
+      internalID: 1272032837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_165
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 99
+        width: 32
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f0d4015664fa744e9f53950eb7a663b
+      internalID: 671329406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_166
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 5
+        width: 211
+        height: 159
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b021fa2a71f4c774b9f0fc63f57b654f
+      internalID: 1376075160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_167
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 8
+        width: 35
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6daa0b7154bc9224bb1ef00a845633bc
+      internalID: 1115517404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_168
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 8
+        width: 93
+        height: 74
+      alignment: 9
+      pivot: {x: 0.18, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f54a10d41fcd094c9d6eafe0e20d70c
+      internalID: -113735054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_169
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 8
+        width: 93
+        height: 74
+      alignment: 9
+      pivot: {x: 0.18, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1925873a77ca1044ae34e71f6c1ccf6
+      internalID: -1013112466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_170
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 8
+        width: 64
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45cb6ba516b57674eb188563cce4a79f
+      internalID: -1599363553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_171
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 8
+        width: 43
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 372d095242d10a640bca4e1f018a1600
+      internalID: 2072130859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_172
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 8
+        width: 34
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9846303d20cf19d42af0e0051ef9f9df
+      internalID: -1340978828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_173
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 5
+        width: 176
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d07c8816dc49342b86012e712e474f
+      internalID: 932298815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_174
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 5
+        width: 68
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4da3c909ecb785846bae0eb06d542336
+      internalID: -1404220558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_31
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 658
+        width: 71
+        height: 73
+      alignment: 9
+      pivot: {x: 0.4, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ba654117acbb5c408d46553cf494e20
+      internalID: -284743471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_32
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 658
+        width: 52
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c3cd9f81b81174d8f71aa0ab98a0b2
+      internalID: -746657563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Smoker7_33
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 692
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 184704c4de034b941998738270070222
+      internalID: -312049506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Smoker7_10: 580792862
+      Smoker7_100: 1060541091
+      Smoker7_101: -742526464
+      Smoker7_102: -600980909
+      Smoker7_103: 2006188634
+      Smoker7_104: -132422007
+      Smoker7_105: 1656151693
+      Smoker7_106: 463119639
+      Smoker7_107: 317551849
+      Smoker7_108: -365582535
+      Smoker7_109: -1755560703
+      Smoker7_11: 651700713
+      Smoker7_110: -1491199354
+      Smoker7_111: 506948726
+      Smoker7_112: -345776697
+      Smoker7_113: 1941753583
+      Smoker7_114: 1229984220
+      Smoker7_115: -987148976
+      Smoker7_116: 1755265499
+      Smoker7_117: 994878469
+      Smoker7_118: 585315947
+      Smoker7_119: -1616025481
+      Smoker7_12: -1549806850
+      Smoker7_120: -2097030897
+      Smoker7_121: 385525745
+      Smoker7_122: -2014821465
+      Smoker7_123: -724307984
+      Smoker7_124: 1757716560
+      Smoker7_125: 734874229
+      Smoker7_126: 147227450
+      Smoker7_127: -1751200345
+      Smoker7_128: -356658637
+      Smoker7_129: 2102200714
+      Smoker7_13: -214355665
+      Smoker7_130: 98772849
+      Smoker7_131: -2131811162
+      Smoker7_132: -722194396
+      Smoker7_133: 1302343644
+      Smoker7_134: -281174852
+      Smoker7_135: 636805751
+      Smoker7_136: 232926920
+      Smoker7_137: -602053264
+      Smoker7_138: 156638221
+      Smoker7_139: -1230647800
+      Smoker7_14: -592125008
+      Smoker7_140: 1192905180
+      Smoker7_141: 2082551125
+      Smoker7_142: -1560984599
+      Smoker7_143: 570093688
+      Smoker7_144: 1141062005
+      Smoker7_145: -2024156656
+      Smoker7_146: -1216956209
+      Smoker7_147: 988846156
+      Smoker7_148: -15165772
+      Smoker7_149: 1042218142
+      Smoker7_15: -762393524
+      Smoker7_150: -838606994
+      Smoker7_151: 1343001510
+      Smoker7_152: 1883079711
+      Smoker7_153: -1286154976
+      Smoker7_154: -400322053
+      Smoker7_155: -184344849
+      Smoker7_156: -1592426906
+      Smoker7_157: -225883369
+      Smoker7_158: -249784753
+      Smoker7_159: -586152848
+      Smoker7_16: 630750125
+      Smoker7_160: -647752271
+      Smoker7_161: -568359123
+      Smoker7_162: 1358586848
+      Smoker7_163: 1709095534
+      Smoker7_164: 1272032837
+      Smoker7_165: 671329406
+      Smoker7_166: 1376075160
+      Smoker7_167: 1115517404
+      Smoker7_168: -113735054
+      Smoker7_169: -1013112466
+      Smoker7_17: -855683322
+      Smoker7_170: -1599363553
+      Smoker7_171: 2072130859
+      Smoker7_172: -1340978828
+      Smoker7_173: 932298815
+      Smoker7_174: -1404220558
+      Smoker7_18: -796676821
+      Smoker7_19: -1701878172
+      Smoker7_20: -776602162
+      Smoker7_21: -1661295750
+      Smoker7_22: -1979717241
+      Smoker7_23: -955372760
+      Smoker7_24: 2115131491
+      Smoker7_25: 432867088
+      Smoker7_26: -1831096522
+      Smoker7_27: -1393056957
+      Smoker7_28: -1244692108
+      Smoker7_29: 284319860
+      Smoker7_30: 1658290496
+      Smoker7_31: -284743471
+      Smoker7_32: -746657563
+      Smoker7_33: -312049506
+      Smoker7_34: -481825996
+      Smoker7_35: -1842742924
+      Smoker7_36: 841300716
+      Smoker7_37: -2019307008
+      Smoker7_38: 1074282175
+      Smoker7_39: 1310660869
+      Smoker7_4: 1300560262
+      Smoker7_40: 1016792223
+      Smoker7_41: 894066231
+      Smoker7_42: 1721238097
+      Smoker7_43: 1821924589
+      Smoker7_44: 2058983717
+      Smoker7_45: 594742302
+      Smoker7_46: 1047386864
+      Smoker7_47: 2053511118
+      Smoker7_48: 318347137
+      Smoker7_49: 1527463562
+      Smoker7_5: 1978260591
+      Smoker7_50: -350717981
+      Smoker7_51: 1428652378
+      Smoker7_52: -447874647
+      Smoker7_53: -1010829917
+      Smoker7_54: 198402089
+      Smoker7_55: -13484785
+      Smoker7_56: -1610225554
+      Smoker7_57: 2141633928
+      Smoker7_58: -1213833145
+      Smoker7_59: -1900674308
+      Smoker7_6: -1152421724
+      Smoker7_60: 1289890392
+      Smoker7_61: -1827820643
+      Smoker7_62: -1863126896
+      Smoker7_63: 1639638362
+      Smoker7_64: -1388415140
+      Smoker7_65: 1928617985
+      Smoker7_66: -121626913
+      Smoker7_67: 1477051482
+      Smoker7_68: -1245987363
+      Smoker7_69: -565027576
+      Smoker7_7: -544406893
+      Smoker7_70: 1820149610
+      Smoker7_71: -1763448148
+      Smoker7_72: 305558884
+      Smoker7_73: -51166620
+      Smoker7_74: -842751998
+      Smoker7_75: 1433498706
+      Smoker7_76: -445287325
+      Smoker7_77: -171702529
+      Smoker7_78: -479893207
+      Smoker7_79: -935342424
+      Smoker7_8: -229394639
+      Smoker7_80: -684548960
+      Smoker7_81: -806334714
+      Smoker7_82: 1852585634
+      Smoker7_83: 683093622
+      Smoker7_84: -1988316622
+      Smoker7_85: -1520849083
+      Smoker7_86: -1030613425
+      Smoker7_87: 1241068647
+      Smoker7_88: 1874255854
+      Smoker7_89: -961891695
+      Smoker7_9: 58756378
+      Smoker7_90: -701307789
+      Smoker7_91: 1173391378
+      Smoker7_92: 521774377
+      Smoker7_93: -653339869
+      Smoker7_94: -1127560759
+      Smoker7_95: -2012096709
+      Smoker7_96: -259542632
+      Smoker7_97: 181655124
+      Smoker7_98: -542368083
+      Smoker7_99: 934061579
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

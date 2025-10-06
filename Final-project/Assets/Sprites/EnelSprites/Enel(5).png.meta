@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: 327e4d4034dd13a4bb2f2bda70cdff08
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Enel(5)_31
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 1337
+        width: 150
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acf16650711057459aded34e7e98cfb
+      internalID: -996605175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_32
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1338
+        width: 206
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb664f44f1c8384f9412a4e084f590d
+      internalID: 2105170838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_34
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1283
+        width: 230
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae645754a69812d4aa085535fea38f89
+      internalID: -148630603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_35
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1283
+        width: 229
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b5d10fadce0c9a4ba95ba31e498a2e6
+      internalID: -1357918327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_36
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1283
+        width: 230
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0ecb70344345704a82ff2ece885923b
+      internalID: -1570153713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_37
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 1282
+        width: 231
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df986b08fdbfbe042a6c9a8463115851
+      internalID: -387557558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_38
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1229
+        width: 230
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bece36ef87d4bc24fa0fdad5a39f70d3
+      internalID: 1537282830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_39
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 1227
+        width: 229
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f5e7f05410f23e4f8dddf218aa18f86
+      internalID: 193829218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_40
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1229
+        width: 230
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6203d34d6b628fd4d9ef9f0115e8ea68
+      internalID: 418872176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_41
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 1175
+        width: 230
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b893c9bb6550264428bada74462fe610
+      internalID: 1555915455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_42
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 1174
+        width: 227
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 99bff10aee9ec964e9cd05cd554442b9
+      internalID: -1150733272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_93
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1106
+        width: 44
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dad3593525ac8243a2958db6e0563bb
+      internalID: 1021620947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_94
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1072
+        width: 44
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2661f14de3043ea4ab5ef4bc98e99835
+      internalID: -1413716097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_95
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1024
+        width: 46
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e5aefcad749d14da4b694721e99e4a
+      internalID: 821884593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_96
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 968
+        width: 43
+        height: 192
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d76348fb3a65db04792d1bbe7039c2bf
+      internalID: 2878694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_97
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 957
+        width: 55
+        height: 193
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 17b63d53c0f47394db30cd34be813e47
+      internalID: -759477589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_98
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 954
+        width: 61
+        height: 196
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d34dbb32a4b21c46b120351e4501dc1
+      internalID: -827611889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_99
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 954
+        width: 61
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 796b75dcb03124c4da2bc253ed411e48
+      internalID: 803945207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_100
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 953
+        width: 63
+        height: 207
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bc34a9903e3ce94798fc9889e105ef7
+      internalID: -2073219825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_101
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 963
+        width: 47
+        height: 186
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fca404e4fe365146b8804e6e9d356bb
+      internalID: -2084134635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_102
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 968
+        width: 27
+        height: 175
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ae4261c2b3e4645a66f5ad40ad9f54
+      internalID: 1523100000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_103
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 969
+        width: 14
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1870b76641433f34daaa6773344b6ca4
+      internalID: -1574153205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_104
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 1002
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fc281486ba2aab4990244a44254fd1c
+      internalID: 1126581056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_105
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 989
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7f099dde456e2f4aa18d639d0eaba65
+      internalID: 604662435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_106
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 977
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0322f590b00e3e149a1d3a9c2701e9f4
+      internalID: -963946132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_107
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 972
+        width: 92
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 01717afb81ccba24299c55c35567151b
+      internalID: 61826599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_108
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 970
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3aa8ff15828a5744986b2c7b5b044f70
+      internalID: -1638256745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_109
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 968
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc3a47102dcf80e4898d6dda81f50d7f
+      internalID: -961000925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_110
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 823
+        width: 92
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa2f77477f1d72548a017447445db088
+      internalID: -1413666696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_111
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 826
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf5d47d2897b90745a6bdc13347cece8
+      internalID: -644946002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_112
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 825
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6cc439727a71c43b3f2ecaaebd5b56
+      internalID: 176044117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_113
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 807
+        width: 128
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b30cdd8a0b4d21429b50cafa63d81c7
+      internalID: -695514183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_114
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 808
+        width: 128
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae28c47e7f08ed24e8d980e1da3e49fd
+      internalID: -1165850946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_115
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 810
+        width: 128
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1bfe3bf356b439b40bdc559f81d1f0d1
+      internalID: 386596336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_116
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 809
+        width: 128
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a508aedcf125a142bea3527a3f99057
+      internalID: -2009008446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_117
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 819
+        width: 108
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f46ba7284a0e8848a7a6901d7aecec7
+      internalID: -2141319795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_118
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 829
+        width: 88
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6207ab835a52e141b9e71c51864367d
+      internalID: -1045768463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_119
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 817
+        width: 112
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 441ce0b96e831cc48a56d68b3e3a4667
+      internalID: -1963481543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_122
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 667
+        width: 112
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 232a07ea79b2f7742b0203895564659e
+      internalID: 2051725850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_132
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 622
+        width: 175
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ca94621c35a8648b921a5eacf87a0e
+      internalID: 158736013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_147
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 716
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4fc32f615dfe544468ede30e0893a070
+      internalID: 575263679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_154
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 622
+        width: 68
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c27995c052d6ea84d86081695220eb83
+      internalID: -1976893555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_163
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 527
+        width: 44
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e38821213e82aca48ac93e66d76ec091
+      internalID: 498601704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_164
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 527
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570129dab4e9e2a448a036df4eb5d109
+      internalID: 1560484634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_165
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 527
+        width: 53
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f718f7eced5d3f46a88a730eb2e9e4b
+      internalID: -734107845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_166
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 527
+        width: 50
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 33dd0a5c53421354ba6c1936ae18049a
+      internalID: 474077623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_167
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 527
+        width: 46
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e3bf67acad2c04a86c5b2ab70938f6
+      internalID: 2039426159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_168
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 527
+        width: 46
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 950f3b4662aa9804eb6881a86fc0570d
+      internalID: 1132596947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_169
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 527
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bdfe8146c3ab3f4cada6a0e94b6b760
+      internalID: 752785571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_170
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 527
+        width: 47
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0add472a6d2eb034bb4b5c01962d299c
+      internalID: -1115659288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_171
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 527
+        width: 79
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dd80e6dd002ab3459902a0cb2ec5f01
+      internalID: 1146059342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_172
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 527
+        width: 63
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83523769a8de7e64ebcb6abd55712a09
+      internalID: 1059600849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_173
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 573
+        width: 179
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f891e08f8b197d4c8076b35d8cc6d86
+      internalID: -1053992471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_182
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 407
+        width: 45
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db6950b5f01d4a74d88a1c3ad141d5f5
+      internalID: 590029802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_183
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 407
+        width: 44
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 153c95f675efb3f428a3311a2549d2b4
+      internalID: 159396498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_184
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 407
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c36d402027a8204d9562809d6e3f89f
+      internalID: 1604502684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_185
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 407
+        width: 46
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21057497577c56641a24098c98104fb5
+      internalID: 401423363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_187
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 407
+        width: 42
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19ab014bb3b266546a716bd9b632eada
+      internalID: -1990545149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_188
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 407
+        width: 42
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: da003a70607d9e04c84ffd6e696306aa
+      internalID: -766142763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_189
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 406
+        width: 48
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15ef5988bff9b9c4c929da6bcfa0bad4
+      internalID: 738764534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_190
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 407
+        width: 45
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5268fce6b784a654cb6d6366ceef6737
+      internalID: 904836346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_192
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 280
+        width: 43
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb515f177fc487a4299dc470ad67367e
+      internalID: 1125823988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_193
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 280
+        width: 43
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c8aea0d86c7ffc41adef6e12cb031f1
+      internalID: 140791042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_194
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 280
+        width: 47
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d57d530ec6b22354db6a3d1687cf5726
+      internalID: -1560239100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_195
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 280
+        width: 46
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50c1df7a07e2c204a9d14e10594a5d1c
+      internalID: 1342857390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_196
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 280
+        width: 48
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9256a9e5807574abd81e6a6ffffdaf
+      internalID: -1698913746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_197
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 280
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a654dc53037221f4fa7d0de0ae9a46e7
+      internalID: 88927659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_198
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 280
+        width: 47
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d943479a1aa3d63499f2ac4cb1d8d412
+      internalID: -538090634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_199
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 280
+        width: 47
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a423de4efe6e351448cfe0f82334edba
+      internalID: 817833307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_200
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 280
+        width: 49
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e701027c476e0b45b22740dc4e82748
+      internalID: 689684220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_201
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 280
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b558da8ea4bbf44cbfaab47a4295841
+      internalID: -2007724247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_202
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 280
+        width: 53
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 209cfc2b45754a4499e1d0abd39e5058
+      internalID: -1024883682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_203
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 280
+        width: 78
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7a22b5761f38284986325a54b99c55a
+      internalID: -972264266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_204
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 279
+        width: 63
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a7d0c08eec799249b948322d8f21f87
+      internalID: -863099581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_214
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 152
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4bb1311e0063fa74b823b196e2ef4dfd
+      internalID: -1863128451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_215
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 152
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed47c1732d9163d4faee2604947d39e7
+      internalID: -573825562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_216
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 152
+        width: 62
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad57dd8cae30fe449994a52da83db265
+      internalID: -1344199417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_217
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 152
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 987883c7ab7b0c148b4ee9659ffe44dd
+      internalID: -1426393850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_218
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 152
+        width: 54
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dcf9369b9ad29c418322a9bc395f19b
+      internalID: -839949710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_333
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 152
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c931b2feb02cf9d4a966ba187a276440
+      internalID: 1696988426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_334
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 153
+        width: 73
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 165347478274a7440b811999da9f9414
+      internalID: -1898377008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_335
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 152
+        width: 55
+        height: 82
+      alignment: 9
+      pivot: {x: 0.4, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 749cf7ed5f623014fbae533a21960961
+      internalID: 2075367175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_336
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 182
+        width: 86
+        height: 43
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15b01454d59c1f548b28149ea2314e5f
+      internalID: -480292558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_338
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 152
+        width: 85
+        height: 45
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d601ec783e2bc1a4fba9cefe6add03a9
+      internalID: -1226798433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_339
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 152
+        width: 80
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffae3ad16d19f144786f60ab28b3f6bb
+      internalID: -460387156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_340
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 152
+        width: 70
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0c550ac6aad8eb48b2808807d097897
+      internalID: -867688558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_341
+      rect:
+        serializedVersion: 2
+        x: 1071
+        y: 149
+        width: 57
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 402261b9a9ead764a9e1cc023cdd7f64
+      internalID: 495473439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_337
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 152
+        width: 90
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5, y: 1}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d90a6fb2068a11842a39c0855ea6fadd
+      internalID: 443135838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_342
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 22
+        width: 72
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 848d0abe45b8906499f381c1f5a06c7c
+      internalID: -476014962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_343
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 22
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8b9947efbcac504680dc0fb90d02dca
+      internalID: 458389956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_344
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 22
+        width: 72
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0781b039330e1747b49393b744bd604
+      internalID: -558289924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_555
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 48
+        width: 86
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 366c24d921913e8498627cf343dfcf48
+      internalID: -557783156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_666
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 44
+        width: 86
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dda9ca873cfd9144a219119673abc04
+      internalID: -1791909941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_777
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 49
+        width: 86
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8c758fded5f5844ba9390e9e8894c59
+      internalID: 27972912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_888
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 46
+        width: 85
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 495dfcf979043f6468680c5aa72b9b88
+      internalID: 1987927239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_235
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 22
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e34eeae2583ac24c93769e50741dd3f
+      internalID: -1919990459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_236
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 22
+        width: 80
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0ffaf68a1dd8d945bab62f370cac0f3
+      internalID: -475415624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_237
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 22
+        width: 61
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05ba51c755802854d805749bd3d64368
+      internalID: 1515634209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_0
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 1337
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e4d4910463521b241826dc26b7616faf
+      internalID: 277234102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_1
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 1337
+        width: 57
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bed3e9cf06cd42046a14e6bdc46638c8
+      internalID: 416250477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_2
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1337
+        width: 104
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90c5494516ba98849b6615f63c1b0dae
+      internalID: 1777910362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_123
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 667
+        width: 116
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e745fbc0a52ed2949a3df6b4cd95ac3f
+      internalID: -644083395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_124
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 674
+        width: 138
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 836937cf709f6a146a2c95b3eed6ecad
+      internalID: -674981729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_125
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 653
+        width: 149
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 168173155dec054488acf67aaee97d70
+      internalID: 1863529338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Enel(5)_126
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 664
+        width: 116
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d79fa782f89076146bb398d0570bcfd1
+      internalID: 295268029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Enel(5)_0: 277234102
+      Enel(5)_1: 416250477
+      Enel(5)_10: 735030315
+      Enel(5)_100: -2073219825
+      Enel(5)_101: -2084134635
+      Enel(5)_102: 1523100000
+      Enel(5)_103: -1574153205
+      Enel(5)_104: 1126581056
+      Enel(5)_105: 604662435
+      Enel(5)_106: -963946132
+      Enel(5)_107: 61826599
+      Enel(5)_108: -1638256745
+      Enel(5)_109: -961000925
+      Enel(5)_11: 825227106
+      Enel(5)_110: -1413666696
+      Enel(5)_111: -644946002
+      Enel(5)_112: 176044117
+      Enel(5)_113: -695514183
+      Enel(5)_114: -1165850946
+      Enel(5)_115: 386596336
+      Enel(5)_116: -2009008446
+      Enel(5)_117: -2141319795
+      Enel(5)_118: -1045768463
+      Enel(5)_119: -1963481543
+      Enel(5)_120: 2006099432
+      Enel(5)_121: 1668156895
+      Enel(5)_122: 2051725850
+      Enel(5)_123: -644083395
+      Enel(5)_124: -674981729
+      Enel(5)_125: 1863529338
+      Enel(5)_126: 295268029
+      Enel(5)_127: -1475491189
+      Enel(5)_128: -1898171646
+      Enel(5)_129: 904798934
+      Enel(5)_13: -33046222
+      Enel(5)_130: -1490337392
+      Enel(5)_131: -508578047
+      Enel(5)_132: 158736013
+      Enel(5)_133: -1356682101
+      Enel(5)_134: -1545275838
+      Enel(5)_135: 2010631771
+      Enel(5)_136: 129597203
+      Enel(5)_137: -38159047
+      Enel(5)_138: -459077944
+      Enel(5)_139: 270641568
+      Enel(5)_14: 860446834
+      Enel(5)_140: -897348858
+      Enel(5)_141: 929250706
+      Enel(5)_142: 533633209
+      Enel(5)_143: 158992178
+      Enel(5)_144: -511115255
+      Enel(5)_145: 667039651
+      Enel(5)_146: 1662083535
+      Enel(5)_147: 575263679
+      Enel(5)_148: -79612408
+      Enel(5)_149: -649833844
+      Enel(5)_15: -501533413
+      Enel(5)_150: -1681209711
+      Enel(5)_151: 1424999626
+      Enel(5)_152: -2099255535
+      Enel(5)_153: -718517723
+      Enel(5)_154: -1976893555
+      Enel(5)_155: 135345886
+      Enel(5)_156: 855269439
+      Enel(5)_157: 2114091636
+      Enel(5)_158: -150735974
+      Enel(5)_159: 1074464515
+      Enel(5)_16: -1301379727
+      Enel(5)_160: 8662873
+      Enel(5)_161: 1711387973
+      Enel(5)_162: 2138033498
+      Enel(5)_163: 498601704
+      Enel(5)_164: 1560484634
+      Enel(5)_165: -734107845
+      Enel(5)_166: 474077623
+      Enel(5)_167: 2039426159
+      Enel(5)_168: 1132596947
+      Enel(5)_169: 752785571
+      Enel(5)_17: 2121186393
+      Enel(5)_170: -1115659288
+      Enel(5)_171: 1146059342
+      Enel(5)_172: 1059600849
+      Enel(5)_173: -1053992471
+      Enel(5)_174: 1010293896
+      Enel(5)_175: -238163921
+      Enel(5)_176: 384213307
+      Enel(5)_177: -1969711513
+      Enel(5)_178: -1811383655
+      Enel(5)_179: -456310148
+      Enel(5)_18: -1600112180
+      Enel(5)_180: 79576313
+      Enel(5)_181: -19971914
+      Enel(5)_182: 590029802
+      Enel(5)_183: 159396498
+      Enel(5)_184: 1604502684
+      Enel(5)_185: 401423363
+      Enel(5)_186: 1570519880
+      Enel(5)_187: -1990545149
+      Enel(5)_188: -766142763
+      Enel(5)_189: 738764534
+      Enel(5)_19: -1939869903
+      Enel(5)_190: 904836346
+      Enel(5)_191: -1649006117
+      Enel(5)_192: 1125823988
+      Enel(5)_193: 140791042
+      Enel(5)_194: -1560239100
+      Enel(5)_195: 1342857390
+      Enel(5)_196: -1698913746
+      Enel(5)_197: 88927659
+      Enel(5)_198: -538090634
+      Enel(5)_199: 817833307
+      Enel(5)_2: 1777910362
+      Enel(5)_20: -933856782
+      Enel(5)_200: 689684220
+      Enel(5)_201: -2007724247
+      Enel(5)_202: -1024883682
+      Enel(5)_203: -972264266
+      Enel(5)_204: -863099581
+      Enel(5)_205: -1005950482
+      Enel(5)_206: 810306003
+      Enel(5)_207: -521117177
+      Enel(5)_208: -1534456165
+      Enel(5)_209: 1217681013
+      Enel(5)_21: 1675395423
+      Enel(5)_210: 393492275
+      Enel(5)_211: 134050729
+      Enel(5)_212: -1914087152
+      Enel(5)_213: -928308149
+      Enel(5)_214: -1863128451
+      Enel(5)_215: -573825562
+      Enel(5)_216: -1344199417
+      Enel(5)_217: -1426393850
+      Enel(5)_218: -839949710
+      Enel(5)_22: -1522770726
+      Enel(5)_23: -2112192173
+      Enel(5)_235: -1919990459
+      Enel(5)_236: -475415624
+      Enel(5)_237: 1515634209
+      Enel(5)_238: -231494038
+      Enel(5)_239: -471931863
+      Enel(5)_24: -638532482
+      Enel(5)_240: 493080623
+      Enel(5)_25: -424913887
+      Enel(5)_26: -2060004213
+      Enel(5)_27: 545353358
+      Enel(5)_28: 565781274
+      Enel(5)_29: 1535097731
+      Enel(5)_30: -788213572
+      Enel(5)_31: -996605175
+      Enel(5)_32: 2105170838
+      Enel(5)_333: 1696988426
+      Enel(5)_334: -1898377008
+      Enel(5)_335: 2075367175
+      Enel(5)_336: -480292558
+      Enel(5)_337: 443135838
+      Enel(5)_338: -1226798433
+      Enel(5)_339: -460387156
+      Enel(5)_34: -148630603
+      Enel(5)_340: -867688558
+      Enel(5)_341: 495473439
+      Enel(5)_342: -476014962
+      Enel(5)_343: 458389956
+      Enel(5)_344: -558289924
+      Enel(5)_35: -1357918327
+      Enel(5)_36: -1570153713
+      Enel(5)_37: -387557558
+      Enel(5)_38: 1537282830
+      Enel(5)_39: 193829218
+      Enel(5)_40: 418872176
+      Enel(5)_41: 1555915455
+      Enel(5)_42: -1150733272
+      Enel(5)_43: 1970918756
+      Enel(5)_44: 363574335
+      Enel(5)_45: 220655433
+      Enel(5)_46: 2083871701
+      Enel(5)_47: 1205695739
+      Enel(5)_48: -651641311
+      Enel(5)_49: -1298518984
+      Enel(5)_50: -206781152
+      Enel(5)_51: -1019741388
+      Enel(5)_52: -1404477302
+      Enel(5)_53: -1166665970
+      Enel(5)_54: 1468694059
+      Enel(5)_555: -557783156
+      Enel(5)_56: 665282878
+      Enel(5)_57: 1093829538
+      Enel(5)_58: -408816700
+      Enel(5)_59: 264783633
+      Enel(5)_60: 1373048268
+      Enel(5)_61: -1263564377
+      Enel(5)_62: 1409517839
+      Enel(5)_63: -1245338909
+      Enel(5)_64: 390635042
+      Enel(5)_65: -2086750535
+      Enel(5)_666: -1791909941
+      Enel(5)_67: -282027248
+      Enel(5)_68: -562164720
+      Enel(5)_69: 2136194840
+      Enel(5)_70: -1405237995
+      Enel(5)_71: 1748959829
+      Enel(5)_72: -693924363
+      Enel(5)_73: -1375014750
+      Enel(5)_74: 1162735251
+      Enel(5)_75: -1544250121
+      Enel(5)_76: -883608705
+      Enel(5)_777: 27972912
+      Enel(5)_78: 2049346985
+      Enel(5)_79: 1103910752
+      Enel(5)_80: 118931122
+      Enel(5)_81: -834490552
+      Enel(5)_82: 195342176
+      Enel(5)_83: -189112896
+      Enel(5)_84: 1375238290
+      Enel(5)_85: 2130303723
+      Enel(5)_86: -1861967731
+      Enel(5)_87: 357099521
+      Enel(5)_888: 1987927239
+      Enel(5)_89: -1496582015
+      Enel(5)_9: 1537663840
+      Enel(5)_90: -871680534
+      Enel(5)_91: -452385695
+      Enel(5)_92: 978473054
+      Enel(5)_93: 1021620947
+      Enel(5)_94: -1413716097
+      Enel(5)_95: 821884593
+      Enel(5)_96: 2878694
+      Enel(5)_97: -759477589
+      Enel(5)_98: -827611889
+      Enel(5)_99: 803945207
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

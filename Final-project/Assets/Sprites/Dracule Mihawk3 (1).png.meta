@@ -1,0 +1,2797 @@
+fileFormatVersion: 2
+guid: d18eeb92a77892b4f87eeebf7fe1d7c4
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1912
+        width: 210
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53bce0eb1025bbd4eabf0a52a2e7ba5a
+      internalID: 2147193964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_1
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 1912
+        width: 258
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd1657aabf60e5244b9670e94527bf9f
+      internalID: -1909208460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_2
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1769
+        width: 88
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd27ce8513cfb643b6f9b9393943359
+      internalID: 1456180584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_3
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1769
+        width: 61
+        height: 84
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 677e99465d0924f48abce67687709335
+      internalID: 753211811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_4
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1769
+        width: 72
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11b7739f0593a4c44a5393b6fe34e75c
+      internalID: 1465574470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_5
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1769
+        width: 78
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc1fda77796934f4384e47264dc14f5a
+      internalID: -1061403128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_6
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1769
+        width: 96
+        height: 58
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d843c3c6d26514549bf53a976fcbac76
+      internalID: -1023008801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_7
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 1769
+        width: 82
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8406c815ce9517418f99429be6ab5a7
+      internalID: -1739499297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_8
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 1769
+        width: 81
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 373b85d52dcc1c44290aef1880397ad2
+      internalID: 510343487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_9
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1769
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0eeccb5f8c903b4689320dcb563b15e
+      internalID: 957580179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_10
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1626
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4276ffae4a139b242aa8ef3ad034b2d8
+      internalID: -1757519129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_11
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1626
+        width: 57
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24d0e83f9c00eb24dac331ab868b6fba
+      internalID: -1283791366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_12
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 1626
+        width: 104
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c690236f3aebe1419950507aefed472
+      internalID: 1696996203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1626
+        width: 104
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78af3ddc3faddd14a811afee3543d8e0
+      internalID: -2038362295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_14
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1626
+        width: 75
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 97a5f4618a29de24a980e779aad797c6
+      internalID: -1899641539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_17
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 1599
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bba6d162429c4f041b763fb984077e68
+      internalID: 888496414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_21
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1120
+        width: 68
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa5ef41f07f0dd0409abaa326557441f
+      internalID: -292635283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_22
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1120
+        width: 91
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5547435f881bd97479fa158864aaa8b4
+      internalID: -106178772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1120
+        width: 53
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0312fa54ea81ecc45849b75efa7c9021
+      internalID: 825235144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_24
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 1120
+        width: 107
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c18d46d53612bf542a99a816c6bdde1f
+      internalID: 787431297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_25
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1120
+        width: 108
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8963bacb87ba7574ea34b900104f87c5
+      internalID: -1764794729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_26
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 1120
+        width: 105
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9ad62172e567024dbf1eb6d68896de5
+      internalID: -2122831085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_27
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1120
+        width: 102
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9950d1d6e1bd9274ca15a00305350779
+      internalID: -55891001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_28
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 1120
+        width: 90
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3df4d800a0453cb4b9264a37613a6f4a
+      internalID: 2105274892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_29
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1120
+        width: 109
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d77ee4eb4bdb9894d834e9053690e637
+      internalID: -1305152297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_30
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 1121
+        width: 96
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51bd649b1cb46fd4395bcaa53ba73049
+      internalID: 1526392468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_31
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 985
+        width: 67
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9429e87add041548a15a6579b0828c4
+      internalID: 12537754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_32
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 985
+        width: 86
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f46aa7dcde35c744d909809df527890c
+      internalID: -348584880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_33
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 985
+        width: 66
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31d6e7eb57d630447aa8824caf446158
+      internalID: 608066019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_34
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 985
+        width: 101
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75f4b2c7087ec69429bc23b8e7510b0a
+      internalID: -836279129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_35
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 985
+        width: 102
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 757bd9579c0977f43bd40ae144a5270f
+      internalID: 1804546993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_36
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 985
+        width: 71
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d9acea0c1684d264fba58a6b39848024
+      internalID: 809594312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_37
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 985
+        width: 59
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60c6f98841a4fc4497c5d197d551223
+      internalID: -246313239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_38
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 985
+        width: 56
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf6bfc157e95d64a87433b2e8aa8d5e
+      internalID: -1439107998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_39
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 985
+        width: 56
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a678f79e12b502448a2f36c7124120c6
+      internalID: -701711454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_40
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 985
+        width: 86
+        height: 55
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7575f42d85f48c649bd3f05992318c03
+      internalID: 1298499199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_41
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 985
+        width: 107
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08be829a2eb538c409627592e812ca93
+      internalID: 1876660972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_42
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 892
+        width: 239
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51f2f9c6d41bea14581d0a8842ec0a50
+      internalID: 7402033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_43
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 897
+        width: 107
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d90fe21d23f1ce429bd46076972bff3
+      internalID: -906275037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_44
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 897
+        width: 107
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 538eec80e19826440b9b5e09d3fe10d3
+      internalID: -354377334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_45
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 897
+        width: 56
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d489bc3b998515747b4a398a7ba0d499
+      internalID: 1236859628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_46
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 897
+        width: 82
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a7fbe83cda9f1b4db8ded640e6ff329
+      internalID: 483866976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_47
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 835
+        width: 226
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fb8ffb0d06094b4394cb0279ebf4dec
+      internalID: -2114366101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_48
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 835
+        width: 226
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef571781bec935c46901e817d21befa5
+      internalID: -233905378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_49
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 835
+        width: 121
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd24e26a167c9cc4595a95f7df611ca9
+      internalID: 74834932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_50
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 835
+        width: 121
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93d78a3426657f443b203b6fdb06b665
+      internalID: 1731157237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 748
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd7fe934686f110438325bffcf44f74f
+      internalID: -1981238826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_52
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 748
+        width: 83
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d33d5a8d0badd144a6021cfee028cba
+      internalID: 821343155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_53
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 748
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56908a5bdcb610b4795662d818fb295c
+      internalID: 1161938926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_54
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 748
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66b9fa2724ec77e45936cf69583b4cba
+      internalID: -688942640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_55
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 748
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a424f7b011a8aaa498578f83c7e92bf8
+      internalID: -1338517286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_56
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 748
+        width: 86
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9fba2c2e10a2834ba5be5dd6ae60091
+      internalID: -307844472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_57
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 748
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1acbac34b66e01943b5c9c9c7d7834d3
+      internalID: 18915278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_58
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 748
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4efe766d33373994d940464b2398e0a4
+      internalID: -670262756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_59
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 748
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 120819090fb84f3448df5f44d9345d08
+      internalID: 743495172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_60
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 748
+        width: 82
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3136a6e5bc70ec043a0752b50499ca82
+      internalID: 1330807715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_61
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 661
+        width: 85
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 41ff6af771564704da884a2f2cd222e8
+      internalID: 1127702480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_62
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 661
+        width: 82
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb521950d3fcd7b46a04e086d283b191
+      internalID: 1041508705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_63
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 661
+        width: 78
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 643b5d4313c568f4996bce5c0d545bb7
+      internalID: 2045949298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_64
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 661
+        width: 78
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b9718db87606c646a56944e81186175
+      internalID: 1625230755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_65
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 661
+        width: 87
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f03c8ed9a992cc64f8a56cc3acf3d15c
+      internalID: 1010778952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_66
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 661
+        width: 89
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e76c41a92d76e045a7b0b134523a5ea
+      internalID: 1384572850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_67
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 661
+        width: 91
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d27e6c157fd37a4cb0b27fc3af849fe
+      internalID: 664045649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_68
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 661
+        width: 87
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bab884eb884c2143a92d482c12908c2
+      internalID: -2053100854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_69
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 573
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de906124033973c40a2b1c9527675e83
+      internalID: -427639693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_70
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 573
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea80fb21ca5b4f6489703b3520e45b93
+      internalID: -173901920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_71
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 573
+        width: 57
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d6ecfe336abfe44fa9a406c24e83dba
+      internalID: 1432266285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_72
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 573
+        width: 60
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4488b9a1baa07b84a9db35ebb919ad57
+      internalID: 264725422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_73
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 573
+        width: 45
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ee38d7b8a9d84249894b85ede16c222
+      internalID: 857720950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_74
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 573
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bede657acdb32434691096801ab682c2
+      internalID: -214996948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_75
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 574
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324465a47b21c334e9e231e00520467b
+      internalID: 691111302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_76
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 573
+        width: 45
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b614b06761c1df4c9010ed4d8c4eb76
+      internalID: 173501640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_77
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 573
+        width: 51
+        height: 74
+      alignment: 9
+      pivot: {x: 0.6, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17d9ed7ab8e0894198fc7dd594bb91e
+      internalID: -1664739039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_78
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 573
+        width: 51
+        height: 74
+      alignment: 9
+      pivot: {x: 0.6, y: 0.6}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbc8fe0f89b287c4ab6b4ace341c9ba5
+      internalID: 309642888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_79
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 573
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19dbc4ef360e1b4448bafde6fd600bf6
+      internalID: -516197787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_80
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 573
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d98e6e2420d2d449f9daa52d586386
+      internalID: -1134625881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_81
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 573
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c71964f9ee114d047bdaef48e08e85a4
+      internalID: -1580948313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_82
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 573
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a21dea6477661244bce416eab27ae16
+      internalID: 1332496945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_83
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 486
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 84feefaaeeb80b74eb9ce7aa305a13c7
+      internalID: -134756493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_84
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 486
+        width: 56
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dcda53896a452724fa26412e1c3d461c
+      internalID: -1957821955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_85
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 486
+        width: 58
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9d5732e7922959459b0bda2242a118c
+      internalID: -763400209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_86
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 486
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e26f9a360929ce4d972072c05d50305
+      internalID: 438858047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_87
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 486
+        width: 64
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8da8b8bfcfcbea34c990f4b9181e6262
+      internalID: -1766723063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_88
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 486
+        width: 68
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 802190bafb4ebeb4ab088ef1c4896f05
+      internalID: 1421317969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_89
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 486
+        width: 63
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52825872522819a49b94d45944ba7fb7
+      internalID: 1360275885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_90
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 486
+        width: 62
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7efccebf55ed9f44a9f88dd34605e633
+      internalID: -53963528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_91
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 486
+        width: 64
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 69fac65f84f698249a59b7d35113b35e
+      internalID: -1025995874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_92
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 486
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 543bfc880bf9af743b7f48b2a6effbc2
+      internalID: 856388892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_93
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 486
+        width: 56
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23feb656ab8855045b4c953d5a0d3e63
+      internalID: 1530810148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_94
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 474
+        width: 73
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2eb86b4d9541ce428957c8469d4699a
+      internalID: -1330651902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_95
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 403
+        width: 103
+        height: 64
+      alignment: 9
+      pivot: {x: 0.505562, y: 0.60503817}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 40c608014a7a5204a89927bc0dea6a85
+      internalID: 1167686082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_96
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 397
+        width: 87
+        height: 64
+      alignment: 9
+      pivot: {x: 0.50941557, y: 0.6887188}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc43726dd00d1940aa772ed98f0689d
+      internalID: 2098732071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_97
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 403
+        width: 86
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e3ea71ef3284264d976785cba5643cd
+      internalID: 1203628267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_98
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 403
+        width: 85
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b4a015cc536a544da703d46b53bb37e
+      internalID: 1247225249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_99
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 403
+        width: 86
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbdde986198b9e444ab0d79ee3e17893
+      internalID: 2133891810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_100
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 403
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fadab38891fdf614ca0f349f24d82d7a
+      internalID: 1340616772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_101
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 403
+        width: 83
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06f5dd9242ca2344bbb149cc439ad681
+      internalID: -833768777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_102
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 403
+        width: 83
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b9b35ec6d6ca364fbc4ab320ababab7
+      internalID: -266273705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_103
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 403
+        width: 82
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd536bc938dac1044a60212d9f954df7
+      internalID: -1923772963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_104
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 307
+        width: 46
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad7690cb2874e845a67f57d3cb51f81
+      internalID: 1639915250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_105
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 308
+        width: 71
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94425108279c71f4aba99a7ede6aa9b6
+      internalID: -1832030400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_106
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 308
+        width: 103
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38146692dcc14b74d8e267d0d4ae9313
+      internalID: -1396181394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_107
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 308
+        width: 105
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae5e3b7089ed779428cb233f6bcfee8d
+      internalID: 1683383878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_108
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 308
+        width: 106
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6bcd86a672b0e641876e3ed24929583
+      internalID: 916533942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_109
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 308
+        width: 104
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff845226fa6c9b14381b824e14e9f005
+      internalID: 737903650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_110
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 308
+        width: 58
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef821a17fe1575742ac6f66c2d7af239
+      internalID: 1312461881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_111
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 308
+        width: 53
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ccebc06bf01f33f469fb85024346379b
+      internalID: -1972125927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_112
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 308
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 864078749e454044daaaf49711084dad
+      internalID: 1019165713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_113
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 308
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8d4db5c1aecdab42be94add86090a51
+      internalID: 948674585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_114
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 308
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16b37c885ae81ac4aa6b4c896fd3f479
+      internalID: 445197676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_115
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 211
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f5fcbe33641b344faf9967bb821e46f
+      internalID: -1516054821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_116
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 211
+        width: 54
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e5db48cc510951b498e8bb69458f3226
+      internalID: 1369115122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_117
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 211
+        width: 47
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33b08c92277c294c9516e4e7ce182f8
+      internalID: -464274422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_118
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 211
+        width: 48
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f507bfab7860e74b8581898c4e395c5
+      internalID: -108464845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_119
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 211
+        width: 113
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d24c3f807c594d44a5ed6de2b474202
+      internalID: -1146982536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_120
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 211
+        width: 113
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a3acc6a7f3494394b9da87c8adb78d12
+      internalID: -2035875312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_121
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 211
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4432f2390ffd47f488e4260333265945
+      internalID: 787507263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_122
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 211
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 667cca67d95555544971e5be164d2921
+      internalID: -342161722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_123
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 211
+        width: 82
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 742b8d1671ec50d47bc15a58096cc951
+      internalID: 1870977087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1468
+        width: 144
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d62a4b75598277941aa429f6309abddd
+      internalID: -440001627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dracule Mihawk3 (1)_16
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1484
+        width: 240
+        height: 128
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34cc28dedcf875b419b247ba5dbfea96
+      internalID: 1589935235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Dracule Mihawk3 (1)_0: 2147193964
+      Dracule Mihawk3 (1)_1: -1909208460
+      Dracule Mihawk3 (1)_10: -1757519129
+      Dracule Mihawk3 (1)_100: 1340616772
+      Dracule Mihawk3 (1)_101: -833768777
+      Dracule Mihawk3 (1)_102: -266273705
+      Dracule Mihawk3 (1)_103: -1923772963
+      Dracule Mihawk3 (1)_104: 1639915250
+      Dracule Mihawk3 (1)_105: -1832030400
+      Dracule Mihawk3 (1)_106: -1396181394
+      Dracule Mihawk3 (1)_107: 1683383878
+      Dracule Mihawk3 (1)_108: 916533942
+      Dracule Mihawk3 (1)_109: 737903650
+      Dracule Mihawk3 (1)_11: -1283791366
+      Dracule Mihawk3 (1)_110: 1312461881
+      Dracule Mihawk3 (1)_111: -1972125927
+      Dracule Mihawk3 (1)_112: 1019165713
+      Dracule Mihawk3 (1)_113: 948674585
+      Dracule Mihawk3 (1)_114: 445197676
+      Dracule Mihawk3 (1)_115: -1516054821
+      Dracule Mihawk3 (1)_116: 1369115122
+      Dracule Mihawk3 (1)_117: -464274422
+      Dracule Mihawk3 (1)_118: -108464845
+      Dracule Mihawk3 (1)_119: -1146982536
+      Dracule Mihawk3 (1)_12: 1696996203
+      Dracule Mihawk3 (1)_120: -2035875312
+      Dracule Mihawk3 (1)_121: 787507263
+      Dracule Mihawk3 (1)_122: -342161722
+      Dracule Mihawk3 (1)_123: 1870977087
+      Dracule Mihawk3 (1)_124: -50545955
+      Dracule Mihawk3 (1)_125: -650617451
+      Dracule Mihawk3 (1)_126: -1248875586
+      Dracule Mihawk3 (1)_127: -671004032
+      Dracule Mihawk3 (1)_128: -1535477464
+      Dracule Mihawk3 (1)_13: -2038362295
+      Dracule Mihawk3 (1)_14: -1899641539
+      Dracule Mihawk3 (1)_15: -440001627
+      Dracule Mihawk3 (1)_16: 1589935235
+      Dracule Mihawk3 (1)_17: 888496414
+      Dracule Mihawk3 (1)_18: 1825105761
+      Dracule Mihawk3 (1)_19: -2006730181
+      Dracule Mihawk3 (1)_2: 1456180584
+      Dracule Mihawk3 (1)_20: 1899253118
+      Dracule Mihawk3 (1)_21: -292635283
+      Dracule Mihawk3 (1)_22: -106178772
+      Dracule Mihawk3 (1)_23: 825235144
+      Dracule Mihawk3 (1)_24: 787431297
+      Dracule Mihawk3 (1)_25: -1764794729
+      Dracule Mihawk3 (1)_26: -2122831085
+      Dracule Mihawk3 (1)_27: -55891001
+      Dracule Mihawk3 (1)_28: 2105274892
+      Dracule Mihawk3 (1)_29: -1305152297
+      Dracule Mihawk3 (1)_3: 753211811
+      Dracule Mihawk3 (1)_30: 1526392468
+      Dracule Mihawk3 (1)_31: 12537754
+      Dracule Mihawk3 (1)_32: -348584880
+      Dracule Mihawk3 (1)_33: 608066019
+      Dracule Mihawk3 (1)_34: -836279129
+      Dracule Mihawk3 (1)_35: 1804546993
+      Dracule Mihawk3 (1)_36: 809594312
+      Dracule Mihawk3 (1)_37: -246313239
+      Dracule Mihawk3 (1)_38: -1439107998
+      Dracule Mihawk3 (1)_39: -701711454
+      Dracule Mihawk3 (1)_4: 1465574470
+      Dracule Mihawk3 (1)_40: 1298499199
+      Dracule Mihawk3 (1)_41: 1876660972
+      Dracule Mihawk3 (1)_42: 7402033
+      Dracule Mihawk3 (1)_43: -906275037
+      Dracule Mihawk3 (1)_44: -354377334
+      Dracule Mihawk3 (1)_45: 1236859628
+      Dracule Mihawk3 (1)_46: 483866976
+      Dracule Mihawk3 (1)_47: -2114366101
+      Dracule Mihawk3 (1)_48: -233905378
+      Dracule Mihawk3 (1)_49: 74834932
+      Dracule Mihawk3 (1)_5: -1061403128
+      Dracule Mihawk3 (1)_50: 1731157237
+      Dracule Mihawk3 (1)_51: -1981238826
+      Dracule Mihawk3 (1)_52: 821343155
+      Dracule Mihawk3 (1)_53: 1161938926
+      Dracule Mihawk3 (1)_54: -688942640
+      Dracule Mihawk3 (1)_55: -1338517286
+      Dracule Mihawk3 (1)_56: -307844472
+      Dracule Mihawk3 (1)_57: 18915278
+      Dracule Mihawk3 (1)_58: -670262756
+      Dracule Mihawk3 (1)_59: 743495172
+      Dracule Mihawk3 (1)_6: -1023008801
+      Dracule Mihawk3 (1)_60: 1330807715
+      Dracule Mihawk3 (1)_61: 1127702480
+      Dracule Mihawk3 (1)_62: 1041508705
+      Dracule Mihawk3 (1)_63: 2045949298
+      Dracule Mihawk3 (1)_64: 1625230755
+      Dracule Mihawk3 (1)_65: 1010778952
+      Dracule Mihawk3 (1)_66: 1384572850
+      Dracule Mihawk3 (1)_67: 664045649
+      Dracule Mihawk3 (1)_68: -2053100854
+      Dracule Mihawk3 (1)_69: -427639693
+      Dracule Mihawk3 (1)_7: -1739499297
+      Dracule Mihawk3 (1)_70: -173901920
+      Dracule Mihawk3 (1)_71: 1432266285
+      Dracule Mihawk3 (1)_72: 264725422
+      Dracule Mihawk3 (1)_73: 857720950
+      Dracule Mihawk3 (1)_74: -214996948
+      Dracule Mihawk3 (1)_75: 691111302
+      Dracule Mihawk3 (1)_76: 173501640
+      Dracule Mihawk3 (1)_77: -1664739039
+      Dracule Mihawk3 (1)_78: 309642888
+      Dracule Mihawk3 (1)_79: -516197787
+      Dracule Mihawk3 (1)_8: 510343487
+      Dracule Mihawk3 (1)_80: -1134625881
+      Dracule Mihawk3 (1)_81: -1580948313
+      Dracule Mihawk3 (1)_82: 1332496945
+      Dracule Mihawk3 (1)_83: -134756493
+      Dracule Mihawk3 (1)_84: -1957821955
+      Dracule Mihawk3 (1)_85: -763400209
+      Dracule Mihawk3 (1)_86: 438858047
+      Dracule Mihawk3 (1)_87: -1766723063
+      Dracule Mihawk3 (1)_88: 1421317969
+      Dracule Mihawk3 (1)_89: 1360275885
+      Dracule Mihawk3 (1)_9: 957580179
+      Dracule Mihawk3 (1)_90: -53963528
+      Dracule Mihawk3 (1)_91: -1025995874
+      Dracule Mihawk3 (1)_92: 856388892
+      Dracule Mihawk3 (1)_93: 1530810148
+      Dracule Mihawk3 (1)_94: -1330651902
+      Dracule Mihawk3 (1)_95: 1167686082
+      Dracule Mihawk3 (1)_96: 2098732071
+      Dracule Mihawk3 (1)_97: 1203628267
+      Dracule Mihawk3 (1)_98: 1247225249
+      Dracule Mihawk3 (1)_99: 2133891810
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

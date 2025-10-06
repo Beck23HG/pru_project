@@ -1,0 +1,1506 @@
+fileFormatVersion: 2
+guid: 2334758b371205f4d898ca6a6f9c7c3b
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Aokiji (04)_54
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1194
+        width: 256
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b0e47beea5c224296381ca818915f0
+      internalID: 837024506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_55
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1101
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a5271d2217eb7448483ecb993d18f9
+      internalID: 1801179725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_57
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 1101
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c285818fe6391f44db2c71f8a5ed8bcb
+      internalID: -668019599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_58
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 1101
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ab4a3f0d0274b04b8476a65d8e38473
+      internalID: -1630345446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_59
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 1101
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a867d522991274086b70889b0c7b35
+      internalID: 1237553361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_60
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1101
+        width: 46
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64480b84d137ba94fbb3277c12b97c0b
+      internalID: 826574729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_61
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 1101
+        width: 71
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98427a05ba78bc4448e50724d4107d0a
+      internalID: -657404777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_62
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 1101
+        width: 77
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26df74c60016d2849a4af58c74f75eee
+      internalID: 95314584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_63
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1101
+        width: 84
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1088dc94a49a8846a5e735122885465
+      internalID: 292689841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_64
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 1101
+        width: 88
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4122bc173f4b65642a3f7fb5256ddb75
+      internalID: -1050275001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_65
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 1101
+        width: 62
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b8896428307794742b45ccca8d010e01
+      internalID: -1633780210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_66
+      rect:
+        serializedVersion: 2
+        x: 739
+        y: 1101
+        width: 59
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 044c15b54b657064c93cf76fede320c6
+      internalID: -585020858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_67
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 1101
+        width: 55
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2495ff13b18d7fe46a3d0ebd419edc10
+      internalID: 939803899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_68
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 1101
+        width: 41
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f17181cb93a93cb42a48200d12f09cf7
+      internalID: 1495320481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_218
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 531
+        width: 208
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a34032bfcc1cb0840b99cbec60efa58c
+      internalID: -1912457320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_219
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 670
+        width: 43
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4a9e61b5bc46cae448cc357cbde7fab5
+      internalID: 1758507632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_220
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 670
+        width: 43
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 908a2c4947eb32242adddb615c1344db
+      internalID: -730759002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_221
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 670
+        width: 43
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48dbd53c84d9e7342b7d9efc69eede82
+      internalID: -761915664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_222
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 670
+        width: 54
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 062433aecbc624c46854963538c9a19e
+      internalID: -1900554591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_223
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 670
+        width: 79
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f08ba0fa9d60a2a4484499564cc9a996
+      internalID: 1948286106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_224
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 670
+        width: 74
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc3917c67fea1fc40812b5d8f553a677
+      internalID: -371067957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_225
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 670
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bd22856ff85755746a9cc2b9cb29a47b
+      internalID: -1214691006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_226
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 670
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46629f260fe48ae40a1b71336e10305b
+      internalID: 138065986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_227
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 670
+        width: 59
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efd5b9f3898a1e244be8d829135122b6
+      internalID: -605068901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_228
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 670
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c65394cbe6e68df4790aeebe19c5eec7
+      internalID: 1095219784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_282
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 327
+        width: 96
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 96e944720c8aad34180f386057145e57
+      internalID: 346286501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_283
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 295
+        width: 256
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 853d6480dc9418648b9c3da5b0696b69
+      internalID: 742848254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_284
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 375
+        width: 208
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7bb66d3052fefa74f92bffc6dfab8b4b
+      internalID: -1989161336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_285
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 383
+        width: 42
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b241137f8be49ab43be5e0d5fa823bf3
+      internalID: -1538105705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_286
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 295
+        width: 256
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 185c3cb340b316245836c10477576660
+      internalID: 440247495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_287
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 204
+        width: 40
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb4ba2461771233488e63da10bcd6983
+      internalID: -1883786730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_288
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 204
+        width: 55
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf351167be4bc6f4bb8f8013a7424739
+      internalID: -1714829175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_289
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 204
+        width: 53
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37dc130cb0e6ccf43adf9a6ee18a2554
+      internalID: 290265437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_290
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 204
+        width: 57
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26663ea581e2b234d8bc8f999b296de3
+      internalID: -889233486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_291
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 204
+        width: 88
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66e98045c1c7c1f4a99b217f4c25df72
+      internalID: -775834092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_292
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 204
+        width: 87
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 528158953664ffa40a8f0ee25f09ee0b
+      internalID: -1700540793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_293
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 204
+        width: 87
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f50a6ae84d5854fa2a2dd6b0134216
+      internalID: 1046069189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_294
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 204
+        width: 84
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c93a591dafd81458636c565d693c71
+      internalID: 1541232067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_295
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 204
+        width: 59
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c34b77dca3694e4d84d08877ac8c93f
+      internalID: -565634278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_359
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 12
+        width: 147
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90456828ef1e40344a6419a0d566dc29
+      internalID: -2001845646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_360
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 12
+        width: 147
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77da608526cff9344ba9cb9dcacb8585
+      internalID: 2123262017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_361
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 12
+        width: 147
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8c39eebd232d6d4ba7641377f1059bf
+      internalID: -53692321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_362
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 12
+        width: 142
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7666888888f9f9e4eafa1ed00bee74e5
+      internalID: -865463723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_363
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 4
+        width: 144
+        height: 119
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38e6278d82ff1044f8682bb9fc1a6fbd
+      internalID: -820626797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_364
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1
+        width: 157
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2107f3e68b9ac1e468f64b690c262e6f
+      internalID: 852576892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Aokiji (04)_365
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1
+        width: 146
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 89873180e5a995d49a4b8792ec0c8373
+      internalID: -1690909931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Aokiji (04)_10: -1087667203
+      Aokiji (04)_100: 189948682
+      Aokiji (04)_101: 39245620
+      Aokiji (04)_102: -1639227326
+      Aokiji (04)_103: -922772245
+      Aokiji (04)_104: 1418284254
+      Aokiji (04)_105: -1494147285
+      Aokiji (04)_106: 1022695503
+      Aokiji (04)_107: -1989317282
+      Aokiji (04)_108: 546236001
+      Aokiji (04)_109: 1249117590
+      Aokiji (04)_11: -1960737446
+      Aokiji (04)_110: 921003006
+      Aokiji (04)_111: -1971433966
+      Aokiji (04)_112: -2042318284
+      Aokiji (04)_113: -1959514785
+      Aokiji (04)_114: -943661270
+      Aokiji (04)_115: -1929497497
+      Aokiji (04)_116: 281823793
+      Aokiji (04)_117: -279102339
+      Aokiji (04)_118: 1496517691
+      Aokiji (04)_119: -1065038698
+      Aokiji (04)_12: 1549705212
+      Aokiji (04)_120: -2032150719
+      Aokiji (04)_121: -482075663
+      Aokiji (04)_122: -1412293201
+      Aokiji (04)_123: 303485281
+      Aokiji (04)_124: 1537826640
+      Aokiji (04)_125: -100881963
+      Aokiji (04)_126: -1205629418
+      Aokiji (04)_127: 1620749278
+      Aokiji (04)_128: 349135344
+      Aokiji (04)_129: 563377284
+      Aokiji (04)_13: -779235594
+      Aokiji (04)_130: 2136271293
+      Aokiji (04)_131: -1554447722
+      Aokiji (04)_132: -1577907021
+      Aokiji (04)_133: 493616938
+      Aokiji (04)_134: -275303427
+      Aokiji (04)_135: -98901225
+      Aokiji (04)_136: -51250968
+      Aokiji (04)_137: -1183733768
+      Aokiji (04)_138: 218387600
+      Aokiji (04)_139: -1190218839
+      Aokiji (04)_14: 1182904302
+      Aokiji (04)_140: 403351031
+      Aokiji (04)_141: 900481973
+      Aokiji (04)_142: -330990865
+      Aokiji (04)_143: -1533310596
+      Aokiji (04)_144: -861515086
+      Aokiji (04)_145: 2088858489
+      Aokiji (04)_146: 1731355045
+      Aokiji (04)_147: -1053597682
+      Aokiji (04)_148: -1760599518
+      Aokiji (04)_149: 1268464119
+      Aokiji (04)_15: 189217014
+      Aokiji (04)_150: 1311509163
+      Aokiji (04)_151: 1023957422
+      Aokiji (04)_152: 1258758707
+      Aokiji (04)_153: -1849063218
+      Aokiji (04)_154: -1804239017
+      Aokiji (04)_155: 264807480
+      Aokiji (04)_156: -1096989721
+      Aokiji (04)_157: 1635393956
+      Aokiji (04)_158: -1125812365
+      Aokiji (04)_159: 121275636
+      Aokiji (04)_16: 99200690
+      Aokiji (04)_160: 303162404
+      Aokiji (04)_161: 340358978
+      Aokiji (04)_162: 1362415233
+      Aokiji (04)_163: -1044481121
+      Aokiji (04)_164: -581608682
+      Aokiji (04)_165: 1084300265
+      Aokiji (04)_166: 39876781
+      Aokiji (04)_167: -862396004
+      Aokiji (04)_168: -1790704780
+      Aokiji (04)_169: 1385366308
+      Aokiji (04)_17: -1062196847
+      Aokiji (04)_170: -47878338
+      Aokiji (04)_171: 488531608
+      Aokiji (04)_172: 643859650
+      Aokiji (04)_173: 178623032
+      Aokiji (04)_174: -212376348
+      Aokiji (04)_175: 1085584742
+      Aokiji (04)_176: -1427219695
+      Aokiji (04)_177: 502516611
+      Aokiji (04)_178: -1209281435
+      Aokiji (04)_179: 1375540131
+      Aokiji (04)_18: -769437535
+      Aokiji (04)_180: 1374369532
+      Aokiji (04)_181: -461029560
+      Aokiji (04)_182: -883762866
+      Aokiji (04)_183: 935043710
+      Aokiji (04)_184: 834048831
+      Aokiji (04)_185: -1739342595
+      Aokiji (04)_186: 1401639103
+      Aokiji (04)_187: 84801217
+      Aokiji (04)_188: 1878205975
+      Aokiji (04)_189: 1002604930
+      Aokiji (04)_19: 604606053
+      Aokiji (04)_190: -2132667665
+      Aokiji (04)_191: 1886458198
+      Aokiji (04)_192: -190650398
+      Aokiji (04)_193: 767767270
+      Aokiji (04)_194: 1581597777
+      Aokiji (04)_195: -197130306
+      Aokiji (04)_196: -2025636344
+      Aokiji (04)_197: -1651546956
+      Aokiji (04)_198: -929635273
+      Aokiji (04)_199: -801056661
+      Aokiji (04)_20: -1126000289
+      Aokiji (04)_200: 1080045645
+      Aokiji (04)_201: -1579563586
+      Aokiji (04)_202: 862840518
+      Aokiji (04)_203: -116962865
+      Aokiji (04)_204: -1648623281
+      Aokiji (04)_205: -1635503259
+      Aokiji (04)_206: 1999237966
+      Aokiji (04)_207: -865864549
+      Aokiji (04)_208: -210901461
+      Aokiji (04)_209: 1625341509
+      Aokiji (04)_21: -783401872
+      Aokiji (04)_210: 83157499
+      Aokiji (04)_211: -1134913713
+      Aokiji (04)_212: 1856771265
+      Aokiji (04)_213: -910551670
+      Aokiji (04)_214: -1615231760
+      Aokiji (04)_215: -2050696574
+      Aokiji (04)_216: -1623855297
+      Aokiji (04)_217: 1296495900
+      Aokiji (04)_218: -1912457320
+      Aokiji (04)_219: 1758507632
+      Aokiji (04)_22: -1211169609
+      Aokiji (04)_220: -730759002
+      Aokiji (04)_221: -761915664
+      Aokiji (04)_222: -1900554591
+      Aokiji (04)_223: 1948286106
+      Aokiji (04)_224: -371067957
+      Aokiji (04)_225: -1214691006
+      Aokiji (04)_226: 138065986
+      Aokiji (04)_227: -605068901
+      Aokiji (04)_228: 1095219784
+      Aokiji (04)_229: -1174820352
+      Aokiji (04)_23: -114833067
+      Aokiji (04)_230: -697706678
+      Aokiji (04)_231: -246611794
+      Aokiji (04)_232: 1103987642
+      Aokiji (04)_233: 807791378
+      Aokiji (04)_234: 45360169
+      Aokiji (04)_235: 2106619363
+      Aokiji (04)_236: 641756667
+      Aokiji (04)_237: 1789278338
+      Aokiji (04)_238: 252832129
+      Aokiji (04)_239: -1409426524
+      Aokiji (04)_24: 388135983
+      Aokiji (04)_240: -1161205337
+      Aokiji (04)_241: 1496781954
+      Aokiji (04)_242: -94794404
+      Aokiji (04)_243: -1295471410
+      Aokiji (04)_244: -594798016
+      Aokiji (04)_245: 1977320589
+      Aokiji (04)_246: 1109183247
+      Aokiji (04)_247: -1720005792
+      Aokiji (04)_248: 1771503640
+      Aokiji (04)_249: -1001241040
+      Aokiji (04)_25: 1072733358
+      Aokiji (04)_250: -436188372
+      Aokiji (04)_251: 1321388909
+      Aokiji (04)_252: 138629563
+      Aokiji (04)_253: -154059587
+      Aokiji (04)_254: -737384734
+      Aokiji (04)_255: 414579329
+      Aokiji (04)_256: 1424735719
+      Aokiji (04)_257: 1717803998
+      Aokiji (04)_258: 1984727292
+      Aokiji (04)_259: 320344760
+      Aokiji (04)_26: -2100429746
+      Aokiji (04)_260: -637643834
+      Aokiji (04)_261: -65566195
+      Aokiji (04)_262: -842224577
+      Aokiji (04)_263: -460542633
+      Aokiji (04)_264: -1254829529
+      Aokiji (04)_265: 1106564117
+      Aokiji (04)_266: -1250801910
+      Aokiji (04)_267: -553598684
+      Aokiji (04)_268: -1301086017
+      Aokiji (04)_269: 1102444248
+      Aokiji (04)_27: 1966126460
+      Aokiji (04)_270: 979112188
+      Aokiji (04)_271: 1370645398
+      Aokiji (04)_272: -545579500
+      Aokiji (04)_273: 516530844
+      Aokiji (04)_274: -831503925
+      Aokiji (04)_275: 293104439
+      Aokiji (04)_276: -2127134796
+      Aokiji (04)_277: 1925546720
+      Aokiji (04)_278: 316865847
+      Aokiji (04)_279: 1049021699
+      Aokiji (04)_28: 219628367
+      Aokiji (04)_280: -336151890
+      Aokiji (04)_281: 1011713195
+      Aokiji (04)_282: 346286501
+      Aokiji (04)_283: 742848254
+      Aokiji (04)_284: -1989161336
+      Aokiji (04)_285: -1538105705
+      Aokiji (04)_286: 440247495
+      Aokiji (04)_287: -1883786730
+      Aokiji (04)_288: -1714829175
+      Aokiji (04)_289: 290265437
+      Aokiji (04)_29: -323533987
+      Aokiji (04)_290: -889233486
+      Aokiji (04)_291: -775834092
+      Aokiji (04)_292: -1700540793
+      Aokiji (04)_293: 1046069189
+      Aokiji (04)_294: 1541232067
+      Aokiji (04)_295: -565634278
+      Aokiji (04)_296: -1221009675
+      Aokiji (04)_297: -597077563
+      Aokiji (04)_298: -1786322805
+      Aokiji (04)_299: -244743286
+      Aokiji (04)_30: -737198704
+      Aokiji (04)_300: 1105832089
+      Aokiji (04)_301: 1607354463
+      Aokiji (04)_302: 1847325405
+      Aokiji (04)_303: -1872641214
+      Aokiji (04)_304: -1981392110
+      Aokiji (04)_305: -317283160
+      Aokiji (04)_306: -307057300
+      Aokiji (04)_307: 469624759
+      Aokiji (04)_308: 1098025507
+      Aokiji (04)_309: 1464630082
+      Aokiji (04)_31: -19411511
+      Aokiji (04)_310: 1405188187
+      Aokiji (04)_311: 1553355427
+      Aokiji (04)_312: 1517449938
+      Aokiji (04)_313: -467978824
+      Aokiji (04)_314: 906102263
+      Aokiji (04)_315: 1197728119
+      Aokiji (04)_316: -2018756219
+      Aokiji (04)_317: -1746821273
+      Aokiji (04)_318: 499129131
+      Aokiji (04)_319: -824246331
+      Aokiji (04)_32: 135282861
+      Aokiji (04)_320: 1118409607
+      Aokiji (04)_321: 1873928789
+      Aokiji (04)_322: -1686500771
+      Aokiji (04)_323: 1737411685
+      Aokiji (04)_324: 803305369
+      Aokiji (04)_325: -1870884943
+      Aokiji (04)_326: -953723319
+      Aokiji (04)_327: 1834932394
+      Aokiji (04)_328: -1372259784
+      Aokiji (04)_329: 1551346398
+      Aokiji (04)_33: 2129296693
+      Aokiji (04)_330: -362149294
+      Aokiji (04)_331: -1782253948
+      Aokiji (04)_332: 733837983
+      Aokiji (04)_333: 1240148281
+      Aokiji (04)_334: -1497634399
+      Aokiji (04)_335: 2140047752
+      Aokiji (04)_336: 1061908156
+      Aokiji (04)_337: -579886952
+      Aokiji (04)_338: -1332593125
+      Aokiji (04)_339: -933257567
+      Aokiji (04)_34: -1817453684
+      Aokiji (04)_340: -1551761706
+      Aokiji (04)_341: -278755565
+      Aokiji (04)_342: -325826929
+      Aokiji (04)_343: 1953576157
+      Aokiji (04)_344: -1562683026
+      Aokiji (04)_345: 1576123165
+      Aokiji (04)_346: -563503435
+      Aokiji (04)_347: -1419165786
+      Aokiji (04)_348: -653430202
+      Aokiji (04)_349: 1251894284
+      Aokiji (04)_35: 1141759080
+      Aokiji (04)_350: 1130672077
+      Aokiji (04)_351: 2044142916
+      Aokiji (04)_352: 80990964
+      Aokiji (04)_353: -1020333365
+      Aokiji (04)_354: 1468235707
+      Aokiji (04)_355: 325466396
+      Aokiji (04)_356: -1965115126
+      Aokiji (04)_357: -924100441
+      Aokiji (04)_358: -608905114
+      Aokiji (04)_359: -2001845646
+      Aokiji (04)_360: 2123262017
+      Aokiji (04)_361: -53692321
+      Aokiji (04)_362: -865463723
+      Aokiji (04)_363: -820626797
+      Aokiji (04)_364: 852576892
+      Aokiji (04)_365: -1690909931
+      Aokiji (04)_366: 194333905
+      Aokiji (04)_367: -1087806298
+      Aokiji (04)_368: 586814137
+      Aokiji (04)_369: -327335219
+      Aokiji (04)_37: -1502386891
+      Aokiji (04)_370: 1305256235
+      Aokiji (04)_371: -1632787681
+      Aokiji (04)_372: -976101479
+      Aokiji (04)_373: -74073032
+      Aokiji (04)_374: -1480613015
+      Aokiji (04)_375: 1925787238
+      Aokiji (04)_376: -1667314752
+      Aokiji (04)_377: -324072581
+      Aokiji (04)_378: -1352502266
+      Aokiji (04)_379: -1325661036
+      Aokiji (04)_38: 1313382335
+      Aokiji (04)_380: -1534225016
+      Aokiji (04)_381: 1836302992
+      Aokiji (04)_382: 745456888
+      Aokiji (04)_383: -712715446
+      Aokiji (04)_384: -1215234135
+      Aokiji (04)_385: -928121654
+      Aokiji (04)_386: 581268013
+      Aokiji (04)_387: 1143738282
+      Aokiji (04)_388: 1728855048
+      Aokiji (04)_389: -984668492
+      Aokiji (04)_39: -977686849
+      Aokiji (04)_390: -866332385
+      Aokiji (04)_391: 1851538248
+      Aokiji (04)_392: -1583532779
+      Aokiji (04)_393: -340552001
+      Aokiji (04)_394: 45310338
+      Aokiji (04)_395: -471112317
+      Aokiji (04)_396: 1274580401
+      Aokiji (04)_397: 525332514
+      Aokiji (04)_398: 204093414
+      Aokiji (04)_399: 1466989824
+      Aokiji (04)_4: 1649620630
+      Aokiji (04)_40: -558186822
+      Aokiji (04)_400: 722745012
+      Aokiji (04)_401: -376665354
+      Aokiji (04)_402: 154150941
+      Aokiji (04)_403: -654324203
+      Aokiji (04)_404: 638883480
+      Aokiji (04)_405: 2093592332
+      Aokiji (04)_406: 2120536068
+      Aokiji (04)_407: -1675544773
+      Aokiji (04)_408: 366062914
+      Aokiji (04)_409: -2012555569
+      Aokiji (04)_41: -350315450
+      Aokiji (04)_410: 2020969884
+      Aokiji (04)_411: 384796548
+      Aokiji (04)_412: -463733512
+      Aokiji (04)_413: -269261381
+      Aokiji (04)_414: -1543534422
+      Aokiji (04)_415: 1778386406
+      Aokiji (04)_416: 469962890
+      Aokiji (04)_417: 1912379992
+      Aokiji (04)_42: 1607126112
+      Aokiji (04)_43: -239601841
+      Aokiji (04)_44: 1808334267
+      Aokiji (04)_45: -438517405
+      Aokiji (04)_46: -731281828
+      Aokiji (04)_47: -618691166
+      Aokiji (04)_48: -422592830
+      Aokiji (04)_49: 741396070
+      Aokiji (04)_5: -778408426
+      Aokiji (04)_50: -1108244898
+      Aokiji (04)_51: 1208777303
+      Aokiji (04)_52: -1572521166
+      Aokiji (04)_53: 1884164294
+      Aokiji (04)_54: 837024506
+      Aokiji (04)_55: 1801179725
+      Aokiji (04)_56: -610566494
+      Aokiji (04)_57: -668019599
+      Aokiji (04)_58: -1630345446
+      Aokiji (04)_59: 1237553361
+      Aokiji (04)_6: 1390599789
+      Aokiji (04)_60: 826574729
+      Aokiji (04)_61: -657404777
+      Aokiji (04)_62: 95314584
+      Aokiji (04)_63: 292689841
+      Aokiji (04)_64: -1050275001
+      Aokiji (04)_65: -1633780210
+      Aokiji (04)_66: -585020858
+      Aokiji (04)_67: 939803899
+      Aokiji (04)_68: 1495320481
+      Aokiji (04)_69: -119624501
+      Aokiji (04)_7: -1841385465
+      Aokiji (04)_70: -277238784
+      Aokiji (04)_71: -1817821703
+      Aokiji (04)_72: -609863827
+      Aokiji (04)_73: -1263995993
+      Aokiji (04)_74: 975265990
+      Aokiji (04)_75: -1273414397
+      Aokiji (04)_76: -51019747
+      Aokiji (04)_77: -560930432
+      Aokiji (04)_78: 452789035
+      Aokiji (04)_79: 874977937
+      Aokiji (04)_8: -1803394798
+      Aokiji (04)_80: -774373581
+      Aokiji (04)_81: 42986010
+      Aokiji (04)_82: -1975318452
+      Aokiji (04)_83: -397496316
+      Aokiji (04)_84: 1145664676
+      Aokiji (04)_85: -1646611071
+      Aokiji (04)_86: 156897255
+      Aokiji (04)_87: -423638104
+      Aokiji (04)_88: 900577740
+      Aokiji (04)_89: -825211882
+      Aokiji (04)_9: -1728134603
+      Aokiji (04)_90: 1100963431
+      Aokiji (04)_91: 1743566913
+      Aokiji (04)_92: -2010676234
+      Aokiji (04)_93: 765557274
+      Aokiji (04)_94: -777984954
+      Aokiji (04)_95: -29928199
+      Aokiji (04)_96: -381876039
+      Aokiji (04)_97: 531942287
+      Aokiji (04)_98: -676182653
+      Aokiji (04)_99: -2024188918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
